@@ -1,0 +1,27 @@
+Date,Region,Product,Revenue,Cost,New_Customers
+2026-01-05,North,Software License,45000,22000,18
+2026-01-12,South,Consulting,32000,15000,10
+2026-01-18,East,Hardware,28000,19000,7
+2026-01-25,West,Software License,51000,24000,15
+2026-02-03,North,Consulting,38000,17000,12
+2026-02-10,South,Hardware,25000,18000,6
+2026-02-17,East,Software License,47000,21000,16
+2026-02-24,West,Consulting,35000,16000,11
+2026-03-02,North,Hardware,30000,20000,8
+2026-03-09,South,Software License,53000,25000,19
+2026-03-16,East,Consulting,40000,18000,13
+2026-03-23,West,Hardware,27000,19500,7
+2026-03-30,North,Software License,49000,23000,17
+2026-04-06,South,Consulting,36000,16500,12
+2026-04-13,East,Hardware,29000,20000,8
+2026-04-20,West,Software License,55000,26000,20
+2026-04-27,North,Consulting,41000,18500,14
+2026-05-04,South,Hardware,31000,21000,9
+2026-05-11,East,Software License,58000,27000,22
+2026-05-18,West,Consulting,42000,19000,15
+2026-05-25,North,Hardware,33000,22000,10
+2026-06-01,South,Software License,60000,28000,24
+2026-06-08,East,Consulting,44000,20000,16
+2026-06-15,West,Hardware,34000,22500,11
+2026-06-22,North,Software License,62000,29000,25
+2026-06-29,South,Consulting,45000,20500,17
